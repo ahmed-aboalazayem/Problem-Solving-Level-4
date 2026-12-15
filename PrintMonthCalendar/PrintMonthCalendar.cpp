@@ -86,7 +86,7 @@ int NumberOfDaysInAMonth(int year, int month)
 }
 
 
-void PrintMonthCalender(int year, int month)
+void PrintMonthCalendar(int year, int month)
 {
 	cout << "\n   _____________ " << GetMonthShortName(month) << " _____________\n" << endl;
 	
@@ -120,5 +120,5 @@ int main()
 	int year = ReadNumberBetween(1, 9999, "Please Enter a Year");
 	int month = ReadNumberBetween(1, 12, "Please Enter a Month");
 
-	PrintMonthCalender(year, month); 
+	PrintMonthCalendar(year, month); 
 }
