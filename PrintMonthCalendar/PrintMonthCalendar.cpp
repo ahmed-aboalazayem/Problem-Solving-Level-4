@@ -72,6 +72,12 @@ int GetDayOfWeek(int year, int month, int day)
 	return ((day + y + abs(y / 4) - abs(y / 100) + abs(y / 400) + abs((31 * m) / 12)) % 7);
 }
 
+bool IsLeapYear(int year)
+{
+	return (year % 400 == 0 || (year % 4 == 0 && year % 100 != 0));
+}
+
+
 int NumberOfDaysInAMonth(int year, int month)
 {
 	if (month < 1 || month > 12)
